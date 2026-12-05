@@ -19,7 +19,7 @@ importers:
         version: 1.3.0(valibot@1.5.0(typescript@7.0.2))
       '@whatsaaaa/design-system':
         specifier: ^1.0.0
-        version: 1.1.0(@playwright/test@1.65.0)
+        version: 1.9.0(@playwright/test@1.65.0)
       '@whatsaaaa/form-builder-affects':
         specifier: 0.2.2-rc.0
         version: 0.2.2-rc.0(@whatsaaaa/form-builder-schema@1.0.0-rc.3(valibot@1.5.0(typescript@7.0.2)))(valibot@1.5.0(typescript@7.0.2))
@@ -548,8 +548,8 @@ packages:
   '@shikijs/vscode-textmate@10.1.0':
     resolution: {integrity: sha512-cVBuhDQjBZaNMTwBquYfPydrUP+E3hE6oYGasx8h6ZrODIM7/r+gxLDXdd66oszbrggZHEntdE6j+5gYIVyMWQ==}
 
-  '@terrazzo/token-types@2.10.0':
-    resolution: {integrity: sha512-93HnrQPUFsZv0k9Z2L0zsxwd2IVLmoI78TwfnHhKPDnGrE+hVyzYRlFi/5ihspNFIbfnXMHW1EmxeiF9m6UPiQ==}
+  '@terrazzo/token-types@2.11.0':
+    resolution: {integrity: sha512-WatsL34sDO8GS8GtdhsKjnOKB2fFjF4EbQCHG8xRfSBw0O2f/BzHQtBOo17YDj88Vub8SFAcYWaOYxjFOJZBgQ==}
 
   '@tybys/wasm-util@0.10.4':
     resolution: {integrity: sha512-W3c4gRigFS0T/Ma4qIYF3GDAc5AQdHb1yL5znJT1Zv1YaD9Kitx656wBjvr19qbiosmZT8lWDM5BEMynUqX65A==}
@@ -741,8 +741,8 @@ packages:
   '@vitest/spy@5.1.0':
     resolution: {integrity: sha512-2DPO5OMHWKrBngC+fCmTQqemNF0gidRhp3lxbBmRhW+M1XJrfgPpqNqWVevXtn2f2ufD5ZaR1B6B641aAlcX5A==}
 
-  '@whatsaaaa/design-system@1.1.0':
-    resolution: {integrity: sha512-IzOsvWMYvITzVNkc0W+/E2HnnTPdLkX0PQ9xqSrpACnJWs+cCd65K4f8jsrwL+WZKvZsy9mhctdopRkHtZI/Ag==}
+  '@whatsaaaa/design-system@1.9.0':
+    resolution: {integrity: sha512-Wq8IOaqw4w14BoYFRAdvsHBuBOBHfzruY3YDkmZg07CqRhLnspAYoFs+jCpPyWpBh7cHr0c7WqEKJtDnT3rT/g==}
     engines: {node: ^22.18.0 || >=24.12.0}
     peerDependencies:
       '@playwright/test': ^1.50.0
@@ -1570,7 +1570,7 @@ snapshots:
 
   '@shikijs/vscode-textmate@10.1.0': {}
 
-  '@terrazzo/token-types@2.10.0': {}
+  '@terrazzo/token-types@2.11.0': {}
 
   '@tybys/wasm-util@0.10.4':
     dependencies:
@@ -1690,9 +1690,9 @@ snapshots:
 
   '@vitest/spy@5.1.0': {}
 
-  '@whatsaaaa/design-system@1.1.0(@playwright/test@1.65.0)':
+  '@whatsaaaa/design-system@1.9.0(@playwright/test@1.65.0)':
     dependencies:
-      '@terrazzo/token-types': 2.10.0
+      '@terrazzo/token-types': 2.11.0
     optionalDependencies:
       '@playwright/test': 1.65.0
 
