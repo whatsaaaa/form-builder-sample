@@ -22,7 +22,7 @@
     "@whatsaaaa/form-builder-affects": "0.2.2-rc.0",
     "@whatsaaaa/form-builder-react": "1.0.0-rc.3",
     "@whatsaaaa/form-builder-schema": "1.0.0-rc.3",
-    "hono": "^4.13.18",
+    "hono": "^5.0.0",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
     "shiki": "^4.6.0",
