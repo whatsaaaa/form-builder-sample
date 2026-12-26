@@ -13,16 +13,16 @@ importers:
         version: 1.2.0(typescript@6.0.3)(valibot@1.5.0(typescript@6.0.3))(vue@3.5.45(typescript@6.0.3))
       '@whatsaaaa/design-system':
         specifier: ^1.0.0
-        version: 1.1.0(@playwright/test@1.65.0)(vue@3.5.45(typescript@6.0.3))
+        version: 1.11.0(@playwright/test@1.65.0)(vue@3.5.45(typescript@6.0.3))
       '@whatsaaaa/form-builder-affects':
-        specifier: 0.2.2-rc.0
-        version: 0.2.2-rc.0(@whatsaaaa/form-builder-schema@1.0.0-rc.3(valibot@1.5.0(typescript@6.0.3)))(valibot@1.5.0(typescript@6.0.3))
+        specifier: 0.2.2
+        version: 0.2.2(@whatsaaaa/form-builder-schema@1.0.0(valibot@1.5.0(typescript@6.0.3)))(valibot@1.5.0(typescript@6.0.3))
       '@whatsaaaa/form-builder-schema':
-        specifier: 1.0.0-rc.3
-        version: 1.0.0-rc.3(valibot@1.5.0(typescript@6.0.3))
+        specifier: 1.0.0
+        version: 1.0.0(valibot@1.5.0(typescript@6.0.3))
       '@whatsaaaa/form-builder-vue':
-        specifier: 1.0.0-rc.3
-        version: 1.0.0-rc.3(@formisch/vue@1.2.0(typescript@6.0.3)(valibot@1.5.0(typescript@6.0.3))(vue@3.5.45(typescript@6.0.3)))(@whatsaaaa/form-builder-schema@1.0.0-rc.3(valibot@1.5.0(typescript@6.0.3)))(valibot@1.5.0(typescript@6.0.3))(vue@3.5.45(typescript@6.0.3))
+        specifier: 1.0.0
+        version: 1.0.0(@formisch/vue@1.2.0(typescript@6.0.3)(valibot@1.5.0(typescript@6.0.3))(vue@3.5.45(typescript@6.0.3)))(@whatsaaaa/form-builder-schema@1.0.0(valibot@1.5.0(typescript@6.0.3)))(valibot@1.5.0(typescript@6.0.3))(vue@3.5.45(typescript@6.0.3))
       shiki:
         specifier: ^4.6.0
         version: 4.6.0
@@ -351,8 +351,8 @@ packages:
   '@shikijs/vscode-textmate@10.1.0':
     resolution: {integrity: sha512-cVBuhDQjBZaNMTwBquYfPydrUP+E3hE6oYGasx8h6ZrODIM7/r+gxLDXdd66oszbrggZHEntdE6j+5gYIVyMWQ==}
 
-  '@terrazzo/token-types@2.10.0':
-    resolution: {integrity: sha512-93HnrQPUFsZv0k9Z2L0zsxwd2IVLmoI78TwfnHhKPDnGrE+hVyzYRlFi/5ihspNFIbfnXMHW1EmxeiF9m6UPiQ==}
+  '@terrazzo/token-types@2.11.0':
+    resolution: {integrity: sha512-WatsL34sDO8GS8GtdhsKjnOKB2fFjF4EbQCHG8xRfSBw0O2f/BzHQtBOo17YDj88Vub8SFAcYWaOYxjFOJZBgQ==}
 
   '@tybys/wasm-util@0.10.4':
     resolution: {integrity: sha512-W3c4gRigFS0T/Ma4qIYF3GDAc5AQdHb1yL5znJT1Zv1YaD9Kitx656wBjvr19qbiosmZT8lWDM5BEMynUqX65A==}
@@ -530,8 +530,8 @@ packages:
       vue:
         optional: true
 
-  '@whatsaaaa/design-system@1.1.0':
-    resolution: {integrity: sha512-IzOsvWMYvITzVNkc0W+/E2HnnTPdLkX0PQ9xqSrpACnJWs+cCd65K4f8jsrwL+WZKvZsy9mhctdopRkHtZI/Ag==}
+  '@whatsaaaa/design-system@1.11.0':
+    resolution: {integrity: sha512-Jc41vcrTVamSA105AHAsXRNtZPcPceVN/aX3g5F2/+XtncYUEn3Dumm79dp3m5hakEp/9jKkOlVNZN5i788+Xw==}
     engines: {node: ^22.18.0 || >=24.12.0}
     peerDependencies:
       '@playwright/test': ^1.50.0
@@ -557,14 +557,14 @@ packages:
       vue:
         optional: true
 
-  '@whatsaaaa/form-builder-affects@0.2.2-rc.0':
-    resolution: {integrity: sha512-fnrn8Zo4CS9ErFC3s8+oFC8HA81M5u2mswJRZdezw+b/0vlujl7gh4csMsbh+kjjvqfrMbAuD/PIBl6MJUFeCg==}
+  '@whatsaaaa/form-builder-affects@0.2.2':
+    resolution: {integrity: sha512-9+5Bx08hryF5fk3ReB45+LDfvEycQQO2CQfCg6c70ilLD/aseMxlVoe45APaj9WGfaChye0nQIVcgewGeiqo7g==}
     peerDependencies:
-      '@whatsaaaa/form-builder-schema': ^1.0.0-rc.0
+      '@whatsaaaa/form-builder-schema': ^1.0.0
       valibot: ^1.3.0
 
-  '@whatsaaaa/form-builder-schema@1.0.0-rc.3':
-    resolution: {integrity: sha512-7Uk8RcIhQIpOVrlAVhjhTQhEdJZ10t5mVyOvxWxbNMrO3rDaFIXzmNQ0D1NqsDAIvmTk/HxIatNxrVC3ZkmiJw==}
+  '@whatsaaaa/form-builder-schema@1.0.0':
+    resolution: {integrity: sha512-m6665MoWIe2ZKU4c0/6YnCmySInj2ituzuz1vNA4215MTyHNzPmh0nad92EhBb21SQZH8YuY2OEgFCq2OwhOvA==}
     peerDependencies:
       '@valibot/to-json-schema': ^1.6.0
       valibot: ^1.3.0
@@ -572,11 +572,11 @@ packages:
       '@valibot/to-json-schema':
         optional: true
 
-  '@whatsaaaa/form-builder-vue@1.0.0-rc.3':
-    resolution: {integrity: sha512-32BLMhE5Uh+G2iISuPToeITjC33qlyT+dkMjQeq1hjpbdhSGyrNkxKtA3c6ZLCCowx8kn8aTr22BjlO0OMCZqg==}
+  '@whatsaaaa/form-builder-vue@1.0.0':
+    resolution: {integrity: sha512-SRQ8L9vH1NfdeJYMWyqaX/MD2RqHLFRUr6+P80hkJgDbOeJgMoCgcTqg8b6CAAlTe3/o27jYJuxdkknN09kLZw==}
     peerDependencies:
       '@formisch/vue': ^1.1.1
-      '@whatsaaaa/form-builder-schema': ^1.0.0-rc.2
+      '@whatsaaaa/form-builder-schema': ^1.0.0
       valibot: ^1.4.1
       vue: ^3.5.2
 
@@ -1535,7 +1535,7 @@ snapshots:
 
   '@shikijs/vscode-textmate@10.1.0': {}
 
-  '@terrazzo/token-types@2.10.0': {}
+  '@terrazzo/token-types@2.11.0': {}
 
   '@tybys/wasm-util@0.10.4':
     dependencies:
@@ -1772,26 +1772,26 @@ snapshots:
       typescript: 6.0.3
       vue: 3.5.45(typescript@6.0.3)
 
-  '@whatsaaaa/design-system@1.1.0(@playwright/test@1.65.0)(vue@3.5.45(typescript@6.0.3))':
+  '@whatsaaaa/design-system@1.11.0(@playwright/test@1.65.0)(vue@3.5.45(typescript@6.0.3))':
     dependencies:
-      '@terrazzo/token-types': 2.10.0
+      '@terrazzo/token-types': 2.11.0
     optionalDependencies:
       '@playwright/test': 1.65.0
       vue: 3.5.45(typescript@6.0.3)
 
-  '@whatsaaaa/form-builder-affects@0.2.2-rc.0(@whatsaaaa/form-builder-schema@1.0.0-rc.3(valibot@1.5.0(typescript@6.0.3)))(valibot@1.5.0(typescript@6.0.3))':
+  '@whatsaaaa/form-builder-affects@0.2.2(@whatsaaaa/form-builder-schema@1.0.0(valibot@1.5.0(typescript@6.0.3)))(valibot@1.5.0(typescript@6.0.3))':
     dependencies:
-      '@whatsaaaa/form-builder-schema': 1.0.0-rc.3(valibot@1.5.0(typescript@6.0.3))
+      '@whatsaaaa/form-builder-schema': 1.0.0(valibot@1.5.0(typescript@6.0.3))
       valibot: 1.5.0(typescript@6.0.3)
 
-  '@whatsaaaa/form-builder-schema@1.0.0-rc.3(valibot@1.5.0(typescript@6.0.3))':
+  '@whatsaaaa/form-builder-schema@1.0.0(valibot@1.5.0(typescript@6.0.3))':
     dependencies:
       valibot: 1.5.0(typescript@6.0.3)
 
-  '@whatsaaaa/form-builder-vue@1.0.0-rc.3(@formisch/vue@1.2.0(typescript@6.0.3)(valibot@1.5.0(typescript@6.0.3))(vue@3.5.45(typescript@6.0.3)))(@whatsaaaa/form-builder-schema@1.0.0-rc.3(valibot@1.5.0(typescript@6.0.3)))(valibot@1.5.0(typescript@6.0.3))(vue@3.5.45(typescript@6.0.3))':
+  '@whatsaaaa/form-builder-vue@1.0.0(@formisch/vue@1.2.0(typescript@6.0.3)(valibot@1.5.0(typescript@6.0.3))(vue@3.5.45(typescript@6.0.3)))(@whatsaaaa/form-builder-schema@1.0.0(valibot@1.5.0(typescript@6.0.3)))(valibot@1.5.0(typescript@6.0.3))(vue@3.5.45(typescript@6.0.3))':
     dependencies:
       '@formisch/vue': 1.2.0(typescript@6.0.3)(valibot@1.5.0(typescript@6.0.3))(vue@3.5.45(typescript@6.0.3))
-      '@whatsaaaa/form-builder-schema': 1.0.0-rc.3(valibot@1.5.0(typescript@6.0.3))
+      '@whatsaaaa/form-builder-schema': 1.0.0(valibot@1.5.0(typescript@6.0.3))
       valibot: 1.5.0(typescript@6.0.3)
       vue: 3.5.45(typescript@6.0.3)
 
